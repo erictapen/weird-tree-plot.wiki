@@ -1,2 +1,2 @@
-
-- easier access to all functionalities (atm you have to execute different java classes with hard coded parameters)
+1. support for additional info in dotfile: Name1 {posx = 0.0, posy = 0.0, size = 1.0} <-- ...
+2. easier access to all functionalities (atm you have to execute different java classes with hard coded parameters)
